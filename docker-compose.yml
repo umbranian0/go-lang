@@ -1,0 +1,12 @@
+services:
+  api:
+    build:
+      context: .
+      target: runtime
+    ports:
+      - "8080:8080"
+
+  tests:
+    build:
+      context: .
+      target: tester
